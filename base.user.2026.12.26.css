@@ -23,10 +23,27 @@
 /*行内代码配置区域*/
 #write code {
   font-family: 'Source Code Pro', 'Courier New', Courier, monospace;
-  font-size: 0.99em; /* 相对正文缩放，也可以写具体值如 14px */
+  font-size: 0.95em; /* 相对正文缩放，也可以写具体值如 14px */
   background-color: #f0f0f0;
-  padding: 0.1em 0.2em;
-  border-radius: 3px;
+  padding: 0.1em 0.15em;
+  border-radius: 4px;
+  line-height: 1.4;
+}
+
+/* 专门针对标题内的行内代码，减小上下内边距 */
+#write h1 code,
+#write h2 code,
+#write h3 code,
+#write h4 code,
+#write h5 code,
+#write h6 code {
+    padding-top: 0px !important;    /* 清除上内边距 */
+    padding-bottom: 0px !important; /* 清除下内边距 */
+    /* 如果仍有遮挡，可以微调行高 */
+    /* line-height: 1.2 !important;  */
+    /*各级标题上下距离*/
+    margin-top: 2rem !important; /* 1.8rem 约为 28.8px，可按需调整 */
+    margin-bottom: 0.4rem !important; /* 标题下方的间距，可按需调整 */
 }
 
 /*
