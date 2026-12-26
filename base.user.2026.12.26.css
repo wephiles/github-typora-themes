@@ -17,7 +17,8 @@
    -------------------------------------------------------------------------- */
 #write,
 #typora-source .CodeMirror-lines {
-  font-family: "Source Code Pro", "宋体", "Microsoft YaHei", "Cascadia Code", "JetBrains Mono", Consolas;
+  font-family: "Source Code Pro", "黑体", "宋体", "Microsoft YaHei", "Cascadia Code", "JetBrains Mono", Consolas;
+  font-size: 17px;
 }
 
 /*行内代码配置区域*/
@@ -28,6 +29,7 @@
   padding: 0.1em 0.15em;
   border-radius: 4px;
   line-height: 1.4;
+  margin: 0.1em;
 }
 
 /* 专门针对标题内的行内代码，减小上下内边距 */
@@ -51,5 +53,5 @@
   */
 #write .CodeMirror-wrap .CodeMirror-code pre {
   font-family: 'Source Code Pro', 'Courier New', Courier, monospace;
-  font-size: 16px; 
+  font-size: 15px; 
 }
